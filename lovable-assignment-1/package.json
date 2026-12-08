@@ -1,0 +1,24 @@
+{
+  "name": "lovable-assignment",
+  "version": "1.0.0",
+  "description": "Wrap your CLI chat agent in HTTP APIs using Express with file-based persistence",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "seed": "bun run src/seed.ts",
+    "test-ai": "bun run src/testAI.ts",
+    "test": "bun test",
+    "test:phase1": "bun test tests/phase1.test.ts",
+    "test:phase2": "bun test tests/phase2.test.ts",
+    "test:phase3": "bun test tests/phase3.test.ts"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^1.5.183",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.0"
+  }
+}
